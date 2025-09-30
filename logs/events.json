@@ -1,0 +1,22 @@
+[
+  {
+    "timestamp": "2025-09-30T22:07:58.743Z",
+    "eventType": "button_click",
+    "description": "User clicked 'Click this button'"
+  },
+  {
+    "timestamp": "2025-09-30T22:07:59.782Z",
+    "eventType": "button_click",
+    "description": "User clicked 'Like'"
+  },
+  {
+    "timestamp": "2025-09-30T22:08:00.360Z",
+    "eventType": "button_click",
+    "description": "User clicked 'Share'"
+  },
+  {
+    "timestamp": "2025-09-30T22:08:01.020Z",
+    "eventType": "button_click",
+    "description": "User clicked 'Follow'"
+  }
+]
